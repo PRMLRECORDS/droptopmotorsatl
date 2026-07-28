@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: droptopmotorsatl
+    env: static
+    staticPublishPath: .
+    headers:
+      # HTML stays fresh so event/pricing edits land immediately;
+      # video, images, and fonts are fingerprint-stable and cache hard.
+      - path: /*.html
+        name: Cache-Control
+        value: no-cache
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=2592000
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer-when-downgrade
+    routes:
+      - type: rewrite
+        source: /card
+        destination: /card.html

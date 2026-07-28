@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Drop Top Motors ATL//Central UMC Mens Car and Bike Show 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:carbikeshow-2026@droptopmotorsatl.com
+DTSTAMP:20260727T120000Z
+DTSTART:20260926T140000Z
+DTEND:20260926T180000Z
+SUMMARY:Central UMC Men's Car & Bike Show (hosted by Drop Top Motors)
+DESCRIPTION:4th Annual Central United Methodist Church Men's Car & Bike Show\, hosted by Drop Top Motors Atlanta.\n\nCars\, trucks\, bikes\, music\, food\, vendors\, and trophies.\n\n$25 per vehicle — includes a FREE meal voucher.\n$50 per vendor booth.\nFree admission for spectators.\n\nRegister: https://droptopmotorsatl.com
+LOCATION:Central United Methodist Church\, 501 Martin Luther King Jr. Dr. SW\, Atlanta\, GA 30314
+URL:https://droptopmotorsatl.com
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Car & Bike Show tomorrow — clean the ride!
+END:VALARM
+END:VEVENT
+END:VCALENDAR

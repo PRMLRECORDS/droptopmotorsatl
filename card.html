@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tap In — Central UMC Men's Car &amp; Bike Show · Sept 26, 2026</title>
+<meta name="description" content="You tapped in! The 4th Annual Central UMC Men's Car & Bike Show — Sat, Sept 26, 2026 · 10 AM–2 PM · Atlanta. Hosted by Drop Top Motors. $25 a vehicle with a free meal voucher, $50 vendor booths.">
+<meta property="og:title" content="Central UMC Men's Car &amp; Bike Show — Tap In">
+<meta property="og:description" content="We want your car. Sat, Sept 26 · 10 AM–2 PM · Atlanta. $25 a vehicle — free meal voucher included.">
+<meta property="og:image" content="assets/img/promo-poster.png">
+<link rel="icon" type="image/png" href="assets/img/logo-square.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* card page — mobile-first, one thumb, zero scrolling fat */
+  body { background: var(--white); }
+  .card-wrap {
+    max-width: 430px; margin: 0 auto;
+    padding: 26px 22px 48px;
+    text-align: center;
+    position: relative;
+  }
+  .card-wrap::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(ellipse 120% 40% at 50% -5%, rgba(216,151,60,.14), transparent 60%);
+    pointer-events: none;
+  }
+  .card-logo { max-width: 300px; margin: 18px auto 6px; }
+  .card-script {
+    font-family: var(--script); color: var(--red);
+    font-size: 40px; line-height: 1.15; margin: 10px 0 4px;
+  }
+  .card-eyebrow {
+    font-family: var(--mono); font-weight: 700; font-size: 11px;
+    letter-spacing: .2em; text-transform: uppercase; color: var(--gold);
+    margin-bottom: 4px;
+  }
+  .card-sub {
+    font-family: var(--head); font-weight: 800; font-size: 13px;
+    letter-spacing: .22em; text-transform: uppercase; margin-bottom: 18px;
+  }
+  /* price pair */
+  .price-row { display: flex; gap: 10px; margin: 4px 0 12px; }
+  .price {
+    flex: 1; background: var(--red); color: var(--white);
+    border-radius: 12px; padding: 12px 8px 11px;
+  }
+  .price--dark { background: var(--choc); }
+  .price b {
+    display: block; font-family: var(--head); font-weight: 800;
+    font-size: 30px; line-height: 1.1;
+  }
+  .price--dark b { color: var(--gold); }
+  .price span {
+    font-family: var(--mono); font-size: 10.5px; font-weight: 500;
+    letter-spacing: .14em; text-transform: uppercase; opacity: .85;
+  }
+  .voucher {
+    background: rgba(216, 151, 60, .2);
+    border: 1px dashed var(--gold);
+    border-radius: 10px; padding: 10px 12px;
+    font-family: var(--mono); font-size: 12px; line-height: 1.5;
+    color: #5a3d20;
+  }
+  .voucher b { color: var(--red); font-weight: 700; }
+  .paynote {
+    margin-top: 10px;
+    font-family: var(--mono); font-size: 10.5px; line-height: 1.6;
+    color: #8a6a52;
+  }
+  .card-stub { margin: 0 auto 8px; }
+  .card-actions { display: flex; flex-direction: column; gap: 13px; margin: 22px 0 10px; }
+  .card-actions .btn { width: 100%; padding: 17px 20px; font-size: 15px; border-radius: 12px; }
+  .tapline {
+    font-family: var(--mono); font-size: 11.5px; font-weight: 500;
+    letter-spacing: .18em; text-transform: uppercase; color: var(--gold);
+    margin: 22px 0 4px;
+  }
+  .card-host {
+    margin-top: 26px;
+    font-family: var(--mono); font-size: 11.5px; line-height: 1.8;
+    color: #6b4c36; letter-spacing: .04em;
+  }
+  .card-host b { font-family: var(--head); font-weight: 800; color: var(--choc); letter-spacing: .06em; }
+  .card-host em { color: var(--gold); font-style: normal; font-weight: 700; }
+  .card-foot {
+    margin-top: 14px;
+    font-family: var(--mono); font-size: 11px; color: rgba(34,9,1,.5);
+    letter-spacing: .05em;
+  }
+  .card-foot a { color: rgba(34,9,1,.7); }
+  /* light-background variant of the powered-by plate */
+  .powered--light {
+    display: inline-flex; align-items: center; gap: 12px;
+    margin: 16px auto 0; padding: 10px 18px;
+    border: 1px solid rgba(175, 27, 29, .35); border-radius: 999px;
+    text-decoration: none;
+  }
+  .powered--light:hover { border-color: var(--red); background: rgba(175, 27, 29, .06); }
+  .powered--light .powered__label {
+    font-family: var(--mono); font-size: 10px; font-weight: 500;
+    letter-spacing: .22em; text-transform: uppercase; color: #8a6a52;
+  }
+  .powered--light .powered__brand {
+    font-family: var(--head); font-weight: 800; font-size: 13px;
+    letter-spacing: .14em; color: var(--red);
+  }
+  .mini-loop {
+    border-radius: 14px; overflow: hidden; margin: 20px auto 4px;
+    box-shadow: 0 0 0 3px var(--white), 0 0 0 5px var(--gold), 0 18px 36px -16px rgba(34,9,1,.45);
+  }
+  .mini-loop video { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+</style>
+</head>
+<body>
+
+<div class="checker" aria-hidden="true"></div>
+
+<main class="card-wrap">
+  <img class="card-logo" src="assets/img/logo-transparent.png" alt="Drop Top Motors Atlanta">
+
+  <p class="card-script">You tapped in.</p>
+  <p class="card-eyebrow">Central UMC Men's · 4th Annual</p>
+  <p class="card-sub">Car &amp; Bike Show · Atlanta</p>
+
+  <div class="stub card-stub" role="group" aria-label="Event date and time">
+    <div class="stub__date"><span class="m">SEPT</span><span class="d">26</span></div>
+    <div class="stub__meta">
+      <span><b>SATURDAY</b> · 2026</span>
+      <span>10:00 AM — 2:00 PM</span>
+      <span>CENTRAL UMC · ATLANTA</span>
+    </div>
+  </div>
+
+  <div class="price-row">
+    <div class="price"><b>$25</b><span>Per vehicle</span></div>
+    <div class="price price--dark"><b>$50</b><span>Vendor booth</span></div>
+  </div>
+  <p class="voucher">🍽️ Register a vehicle, get a <b>FREE meal voucher</b></p>
+  <p class="paynote">Spots are limited — claim yours now.</p>
+
+  <div class="mini-loop">
+    <video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-label="Car show highlights">
+      <source src="assets/video/hero-loop.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <p class="tapline">— We want your car —</p>
+
+  <div class="card-actions">
+    <a class="btn btn--red" href="https://tally.so/r/xXEpdd" target="_blank" rel="noopener">🏁 Register My Ride — $25</a>
+    <a class="btn btn--gold" href="https://tally.so/r/Npv6A0" target="_blank" rel="noopener">🛍️ Vendor Booth — $50</a>
+    <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Central+United+Methodist+Church%2C+501+Martin+Luther+King+Jr+Dr+SW%2C+Atlanta%2C+GA+30314" target="_blank" rel="noopener">📍 Get Directions</a>
+    <a class="btn btn--ghost" href="assets/car-bike-show-2026.ics" download>📆 Save the Date</a>
+    <a class="btn btn--ghost" href="index.html">🌐 Full Event Site</a>
+    <button class="btn btn--ghost" id="shareBtn" type="button">📲 Share This Event</button>
+    <!-- Add Instagram button here once the official handle is confirmed:
+    <a class="btn btn--ghost" href="https://instagram.com/HANDLE" target="_blank" rel="noopener">📸 Follow Us</a> -->
+  </div>
+
+  <p class="card-host">Hosted by <b>Drop Top Motors Atlanta</b><br>
+  Atlanta's premiere luxury drop top dealership<br>
+  <em>Physical location coming soon</em></p>
+
+  <a class="powered powered--light" href="https://prmlrecords.com" target="_blank" rel="noopener">
+    <span class="powered__label">Powered by</span>
+    <span class="powered__brand">PRML RECORDS</span>
+  </a>
+
+  <p class="card-foot">droptopmotorsatl.com</p>
+</main>
+
+<div class="checker" aria-hidden="true"></div>
+
+<script>
+  const shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', async () => {
+    const data = {
+      title: "Central UMC Men's Car & Bike Show",
+      text: 'We want your car! Sat, Sept 26 · 10 AM–2 PM · Atlanta. $25 a vehicle, free meal voucher:',
+      url: 'https://droptopmotorsatl.com'
+    };
+    if (navigator.share) {
+      try { await navigator.share(data); } catch (e) { /* user closed the sheet */ }
+    } else {
+      await navigator.clipboard.writeText(data.url);
+      shareBtn.textContent = '✅ Link Copied!';
+      setTimeout(() => { shareBtn.textContent = '📲 Share This Event'; }, 2000);
+    }
+  });
+</script>
+</body>
+</html>
